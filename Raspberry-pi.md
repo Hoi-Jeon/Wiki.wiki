@@ -13,13 +13,13 @@ sudo rm -rf .config/ibus
 # Run ibus daemon when booting
 im-config -n ibus
 ```
-[Reference](http://shallweeee.blogspot.com/2019/12/ibus.html)
+[Link](http://shallweeee.blogspot.com/2019/12/ibus.html)
 
 # Print Server: Setup a Network Printer
-[Reference](https://pimylifeup.com/raspberry-pi-print-server/)
+[Link](https://pimylifeup.com/raspberry-pi-print-server/)
 
 # Samba: Set up a Raspberry Pi as a File Server for your local network
-[Reference](https://magpi.raspberrypi.org/articles/samba-file-server)
+[Link](https://magpi.raspberrypi.org/articles/samba-file-server)
 
 # youtube-dl
-[Reference](https://ytdl-org.github.io/youtube-dl/download.html)
+[Link](https://ytdl-org.github.io/youtube-dl/download.html)
