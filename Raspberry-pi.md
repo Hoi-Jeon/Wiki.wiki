@@ -1,4 +1,4 @@
-# Install Korean font in Raspberry pi
+# Install Korean font
 
 ```bash
 # Install fonts and Hangul input
@@ -13,7 +13,7 @@ sudo rm -rf .config/ibus
 # Run ibus daemon when booting
 im-config -n ibus
 ```
-[Link](http://shallweeee.blogspot.com/2019/12/ibus.html)
+[해볼까?: ibus 실행 안될 때](http://shallweeee.blogspot.com/2019/12/ibus.html)
 
 # Print Server
 [Raspberry Pi Print Server: Setup a Network Printer](https://pimylifeup.com/raspberry-pi-print-server/)
