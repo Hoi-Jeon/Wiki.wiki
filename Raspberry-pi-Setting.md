@@ -13,7 +13,7 @@ sudo rm -rf .config/ibus
 # Run ibus daemon when booting
 im-config -n ibus
 ```
-[Ref](http://shallweeee.blogspot.com/2019/12/ibus.html)
+[Reference](http://shallweeee.blogspot.com/2019/12/ibus.html)
 
 
 # 
