@@ -15,12 +15,11 @@ im-config -n ibus
 ```
 [Reference](http://shallweeee.blogspot.com/2019/12/ibus.html)
 
-# Raspberry Pi Print Server: Setup a Network Printer
-
+# Print Server: Setup a Network Printer
 [Reference](https://pimylifeup.com/raspberry-pi-print-server/)
 
-# 
+# Samba: Set up a Raspberry Pi as a File Server for your local network
+[Reference](https://magpi.raspberrypi.org/articles/samba-file-server)
 
-
-
-
+# youtube-dl
+[Reference](https://ytdl-org.github.io/youtube-dl/download.html)
