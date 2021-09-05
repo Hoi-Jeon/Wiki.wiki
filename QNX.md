@@ -1,1 +1,0 @@
-[QNX Momentics IDE 7.0 User's guide](http://www.qnx.com/developers/docs/7.0.0/#com.qnx.doc.ide.userguide/topic/about.html)
