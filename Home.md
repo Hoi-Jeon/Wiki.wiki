@@ -1,8 +1,10 @@
 # HP 320K
-HP 320K keyboard has a fixed function. So, "Fn" key should be pressed to have "print" or "Tone control"
+HP 320K keyboard has a fixed function. 
+So, "Fn" key should be pressed to have "print" or "Tone control"
 Check --> fn presss + F8 -> print screen?
 
 https://askubuntu.com/questions/1240575/automatic-screen-lock-not-working-ubuntu-20-04/1245067
+sudo systemctl status display-manager
 
 https://itectec.com/ubuntu/ubuntu-cant-lock-screen-with-shortcut-on-ubuntu-20-04-gnome/
 
