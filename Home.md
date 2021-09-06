@@ -16,3 +16,4 @@ https://askubuntu.com/questions/831490/ubuntu-16-04-screen-lock-suddenly-not-wor
 
 # dconf-editor
 https://itectec.com/ubuntu/ubuntu-how-to-restore-default-keyboard-shortcuts/
+https://askubuntu.com/questions/17626/how-can-i-restore-default-keyboard-shortcuts
