@@ -13,3 +13,6 @@ dconf reset -f /
 
 # gnome screensaver
 https://askubuntu.com/questions/831490/ubuntu-16-04-screen-lock-suddenly-not-working
+
+# dconf-editor
+https://itectec.com/ubuntu/ubuntu-how-to-restore-default-keyboard-shortcuts/
