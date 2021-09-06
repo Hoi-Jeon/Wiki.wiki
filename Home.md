@@ -1,1 +1,15 @@
-Welcome to the Wiki wiki!
+fn presss + F8 -> print screen?
+
+https://askubuntu.com/questions/1240575/automatic-screen-lock-not-working-ubuntu-20-04/1245067
+
+https://itectec.com/ubuntu/ubuntu-cant-lock-screen-with-shortcut-on-ubuntu-20-04-gnome/
+
+
+# see the syslog
+https://help.ubuntu.com/community/LinuxLogFiles
+
+# reset (not recommending)
+dconf reset -f /
+
+# gnome screensaver
+https://askubuntu.com/questions/831490/ubuntu-16-04-screen-lock-suddenly-not-working
