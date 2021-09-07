@@ -1,6 +1,6 @@
 # What is "Source"?
-Sourcing a script will run the commands in the current shell process.
-Executing a script will run the commands in a new shell process.
+Sourcing a script will run the commands in the current shell process.<br>
+Executing a script will run the commands in a new shell process.<br>
 [Difference between executing a script and sourcing it in Linux](https://dev.to/amrhrabdeen/difference-between-executing-a-script-and-sourcing-it-in-linux-570f)
 
 # Rename all files in the same folder
@@ -30,4 +30,4 @@ The second definition with the export command is another way of defining a varia
 # When to use () vs. {} in bash?
 Parentheses() cause the commands to be run in a subshell.<br>
 Braces{} cause the commands to be grouped together but not in a subshell.<br>
-[Link](https://askubuntu.com/questions/606378/when-to-use-vs-in-bash)
+[When to use () vs. {} in bash?](https://askubuntu.com/questions/606378/when-to-use-vs-in-bash)
