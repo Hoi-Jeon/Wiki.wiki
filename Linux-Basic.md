@@ -29,5 +29,6 @@ The second definition with the export command is another way of defining a varia
 [Defining a Bash Variable With or Without ‘export’](https://www.baeldung.com/linux/bash-variables-export)
 
 # When to use () vs. {} in bash?
-TBD
+* Parentheses cause the commands to be run in a subshell.
+* Braces cause the commands to be grouped together but not in a subshell.
 [Link](https://askubuntu.com/questions/606378/when-to-use-vs-in-bash)
