@@ -31,3 +31,4 @@ The second definition with the export command is another way of defining a varia
 Parentheses() cause the commands to be run in a subshell.<br>
 Braces{} cause the commands to be grouped together but not in a subshell.<br>
 [When to use () vs. {} in bash?](https://askubuntu.com/questions/606378/when-to-use-vs-in-bash)
+[How to use double or single brackets, parentheses, curly braces](https://stackoverflow.com/questions/2188199/how-to-use-double-or-single-brackets-parentheses-curly-braces)
