@@ -1,4 +1,4 @@
-'''C++
+```C++
 // https://www.journaldev.com/37371/static-cast-in-c
 #include <iostream>
  
@@ -62,5 +62,4 @@ DerivedClass Object: a = 200 , b = 200 , c = 10
 After casting BaseClass object to DerivedClass, DerivedClass Object: a = 20 , b = 25 , c = 0
 After casting DerivedClass object to BaseClass, BaseClass Object: a = 200 , b = 200
 */
-
-'''
+```
