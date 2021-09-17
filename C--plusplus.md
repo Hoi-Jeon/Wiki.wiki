@@ -1,3 +1,4 @@
+# Static cast example
 ```C++
 // https://www.journaldev.com/37371/static-cast-in-c
 #include <iostream>
@@ -61,5 +62,71 @@ BaseClass Object: a = 20 , b = 25
 DerivedClass Object: a = 200 , b = 200 , c = 10
 After casting BaseClass object to DerivedClass, DerivedClass Object: a = 20 , b = 25 , c = 0
 After casting DerivedClass object to BaseClass, BaseClass Object: a = 200 , b = 200
+*/
+```
+
+# Dynamic cast example
+```C++
+// https://www.journaldev.com/37371/static-cast-in-c
+#include <iostream>
+ 
+using namespace std;
+ 
+class BaseClass {
+    public:
+        int a, b;
+        BaseClass(int val_a = 200, int val_b = 200) { 
+        a = val_a; b = val_b; 
+        }
+        virtual void print_obj() {
+        cout<<"BaseClass Object: a = "<< a <<" , b = " <<b<< endl;
+        }
+        ~BaseClass() {
+        }
+};
+ 
+// We can cast only if the inheritance is public
+class DerivedClass : public BaseClass {
+    public:
+        int c;
+        DerivedClass(int val_c = 100) { c = val_c; }
+        void print_obj() {
+            cout << "DerivedClass Object: a = " << a << " , b = " << b << " , c = " << c << endl; 
+        }
+        ~DerivedClass() {
+        }
+};
+ 
+int main() {
+    // We can only cast through inheritance if we use pointers
+    // Otherwise, you need to construct the type conversion methods yourself
+    BaseClass* base_obj = new BaseClass(20, 25);
+    DerivedClass* derived_obj = new DerivedClass(10);
+ 
+    base_obj->print_obj();
+    derived_obj->print_obj();
+ 
+    // Cast downwards - Can do this only if you don't use Virtual Inheritance
+    DerivedClass* base_to_derived = dynamic_cast<DerivedClass*>(base_obj);
+    cout << "After casting BaseClass object to DerivedClass, (Error)\n";
+    //base_to_derived->print_obj(); // ERROR
+ 
+    // Can cast upwards - Redundant
+    BaseClass* derived_to_base = dynamic_cast<BaseClass*>(derived_obj);
+    cout << "After casting DerivedClass object to BaseClass, ";
+    derived_to_base->print_obj();
+ 
+    // Free the pointers
+    delete base_obj;
+    delete derived_obj;
+ 
+    return 0;
+}
+
+/*
+BaseClass Object: a = 20 , b = 25
+DerivedClass Object: a = 200 , b = 200 , c = 10
+After casting BaseClass object to DerivedClass, (Error)
+After casting DerivedClass object to BaseClass, DerivedClass Object: a = 200 , b = 200 , c = 10
 */
 ```
