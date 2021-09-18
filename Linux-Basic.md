@@ -32,3 +32,24 @@ Parentheses() cause the commands to be run in a subshell.<br>
 Braces{} cause the commands to be grouped together but not in a subshell.<br>
 [When to use () vs. {} in bash?](https://askubuntu.com/questions/606378/when-to-use-vs-in-bash)<br>
 [How to use double or single brackets, parentheses, curly braces](https://stackoverflow.com/questions/2188199/how-to-use-double-or-single-brackets-parentheses-curly-braces)
+
+# Linux Screen Command
+
+Named sessions are useful when you run multiple screen sessions. To create a named session, run the screen command with the following arguments:
+```bash
+screen -S session_name
+```
+You can detach from the screen session at any time by typing:
+```bash
+Ctrl+a d
+```
+To find the session ID list the current running screen sessions with:
+```bash
+screen -ls
+```
+If you want to restore screen 10835.pts-0, then type the following command:
+```bash
+screen -r "the session ID (e.g. 12345)"
+```
+
+[How To Use Linux Screen](https://linuxize.com/post/how-to-use-linux-screen/)
