@@ -3,8 +3,7 @@
 Google Mock - a framework for writing C++ mock classes. The MATCHER* family of macros can be used in a namespace scope to
 define custom matchers easily.
 
-Basic Usage
-===========
+## Basic Usage
 
 The syntax
 ```cpp
