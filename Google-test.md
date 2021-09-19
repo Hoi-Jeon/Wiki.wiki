@@ -31,4 +31,5 @@ If the above assertion fails, it will print something like: <br>
   Value of: some_expression<br>
   Expected: is even<br>
     Actual: 7<br>
+
 where the description "is even" is automatically calculated from the matcher name IsEven.
