@@ -51,5 +51,10 @@ If you want to restore screen 10835.pts-0, then type the following command:
 ```bash
 screen -r "the session ID (e.g. 12345)"
 ```
-
 [How To Use Linux Screen](https://linuxize.com/post/how-to-use-linux-screen/)
+
+# What is /dev/null 2>&1?
+/dev/null special file. This is a Pseudo-devices special file. <br>
+2>&1 (Merges output from stream 2 with stream 1)<br>Whenever you execute a program, the operating system always opens three files, standard input, standard output, and standard error as we know whenever a file is opened, the operating system (from kernel) returns a non-negative integer called a file descriptor. The file descriptor for these files are 0, 1, and 2, respectively.<br>
+So 2>&1 simply says redirect standard error to standard output.
+[What is /dev/null 2>&1?](https://stackoverflow.com/questions/10508843/what-is-dev-null-21)
