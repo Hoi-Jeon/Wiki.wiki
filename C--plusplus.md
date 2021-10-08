@@ -1,3 +1,42 @@
+# std::function and std::bind
+As described in Callable, when invoking a pointer to non-static member function or pointer to non-static data member, the first argument has to be a reference or pointer (including, possibly, smart pointer such as std::shared_ptr and std::unique_ptr) to an object whose member will be accessed.
+
+```C++
+class MyClass {
+private:
+    //just shorthand to avoid long typing
+    typedef std::function<void (float result)> TCallback;
+
+    //this function takes long time
+    void longRunningFunction(TCallback callback)
+    {
+        //do some long running task
+        //...
+        //callback to return result
+        callback(result);
+    }
+
+    //this function gets called by longRunningFunction after its done
+    void afterCompleteCallback(float result)
+    {
+        std::cout << result;
+    }
+
+public:
+    int longRunningFunctionAsync()
+    {
+        //create callback - this equivalent of safe function pointer
+        auto callback = std::bind(&MyClass::afterCompleteCallback, 
+            this, std::placeholders::_1);
+
+        //normally you want to start below function on seprate thread, 
+        //but for illustration we will just do simple call
+        longRunningFunction(callback);
+    }
+};
+```
+[A good example from stackoverflow.com](https://stackoverflow.com/a/40944576)
+
 # Static cast example
 ```C++
 // https://www.journaldev.com/37371/static-cast-in-c
