@@ -105,7 +105,6 @@ After casting DerivedClass object to BaseClass, BaseClass Object: a = 200 , b = 
 ```
 
 # Dynamic cast example
-dynamic_cast<br>
 When dealing with polymorphism, you’ll often encounter cases where you have a pointer to a base class, but you want to access some information that exists only in a derived class.<br> C++ provides a casting operator named dynamic_cast that can be used for just this purpose. Although dynamic casts have a few different capabilities, by far the most common use for dynamic casting is for converting base-class pointers into derived-class pointers. This process is called downcasting.
 
 ```C++
