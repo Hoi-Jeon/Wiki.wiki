@@ -105,7 +105,8 @@ After casting DerivedClass object to BaseClass, BaseClass Object: a = 200 , b = 
 ```
 
 # Dynamic cast example
-"The need for dynamic_cast generally arises because we want perform derived class operation on a derived class object, but we have only a pointer-or reference-to-base." -Scott Meyers
+"The need for dynamic_cast generally arises because we want perform derived class operation on a derived class object, but we have only a pointer-or reference-to-base." -Scott Meyers<br>
+[Ref: ]<https://www.bogotobogo.com/cplusplus/upcasting_downcasting.php>
 
 ```C++
 // https://www.journaldev.com/37371/static-cast-in-c
