@@ -111,7 +111,7 @@ After casting DerivedClass object to BaseClass, BaseClass Object: a = 200 , b = 
 ```C++
 // https://www.journaldev.com/37371/static-cast-in-c
 #include <iostream>
-u^sing namespace std;
+using namespace std;
  
 class BaseClass {
     public:
@@ -122,11 +122,9 @@ class BaseClass {
         virtual void print_obj() {
         cout<<"BaseClass Object: a = "<< a <<" , b = " <<b<< endl;
         }
-        ~BaseClass() {
-        }
+        ~BaseClass() { }
 };
  
-// We can cast only if the inheritance is public
 class DerivedClass : public BaseClass {
     public:
         int c;
@@ -134,97 +132,32 @@ class DerivedClass : public BaseClass {
         void print_obj() {
             cout << "DerivedClass Object: a = " << a << " , b = " << b << " , c = " << c << endl; 
         }
-        ~DerivedClass() {
-        }
+        ~DerivedClass() { }
 };
  
 int main() {
-    // We can only cast through inheritance if we use pointers
-    // Otherwise, you need to construct the type conversion methods yourself
     BaseClass* base_obj = new BaseClass(20, 25);
     DerivedClass* derived_obj = new DerivedClass(10);
  
     base_obj->print_obj();
     derived_obj->print_obj();
  
-    // Cast downwards - not work
+    // Downcasting - not work
     DerivedClass* base_to_derived = dynamic_cast<DerivedClass*>(base_obj);
     if (base_to_derived == nullptr)
         cout << "After casting BaseClass object to DerivedClass, Error\n";
-    else 
-    {
+    else {
         cout << "After casting BaseClass object to DerivedClass, \n";
         base_to_derived->print_obj(); 
     }
-    
  
-    // Can cast upwards - Redundant
+    // Upcasting - redundant
     BaseClass* derived_to_base = dynamic_cast<BaseClass*>(derived_obj);
     cout << "After casting DerivedClass object to BaseClass, ";
     derived_to_base->print_obj();
  
-    // Free the pointers
     delete base_obj;
-    delete derived_obj;
- 
-    return 0;
-}#include <iostream>
-u^sing namespace std;
- 
-class BaseClass {
-    public:
-        int a, b;
-        BaseClass(int val_a = 200, int val_b = 200) { 
-        a = val_a; b = val_b; 
-        }
-        virtual void print_obj() {
-        cout<<"BaseClass Object: a = "<< a <<" , b = " <<b<< endl;
-        }
-        ~BaseClass() {
-        }
-};
- 
-// We can cast only if the inheritance is public
-class DerivedClass : public BaseClass {
-    public:
-        int c;
-        DerivedClass(int val_c = 100) { c = val_c; }
-        void print_obj() {
-            cout << "DerivedClass Object: a = " << a << " , b = " << b << " , c = " << c << endl; 
-        }
-        ~DerivedClass() {
-        }
-};
- 
-int main() {
-    // We can only cast through inheritance if we use pointers
-    // Otherwise, you need to construct the type conversion methods yourself
-    BaseClass* base_obj = new BaseClass(20, 25);
-    DerivedClass* derived_obj = new DerivedClass(10);
- 
-    base_obj->print_obj();
-    derived_obj->print_obj();
- 
-    // Cast downwards - not work
-    DerivedClass* base_to_derived = dynamic_cast<DerivedClass*>(base_obj);
-    if (base_to_derived == nullptr)
-        cout << "After casting BaseClass object to DerivedClass, Error\n";
-    else 
-    {
-        cout << "After casting BaseClass object to DerivedClass, \n";
-        base_to_derived->print_obj(); 
-    }
-    
- 
-    // Can cast upwards - Redundant
-    BaseClass* derived_to_base = dynamic_cast<BaseClass*>(derived_obj);
-    cout << "After casting DerivedClass object to BaseClass, ";
-    derived_to_base->print_obj();
- 
-    // Free the pointers
-    delete base_obj;
-    delete derived_obj;
- 
+    delete derived_obj; 
     return 0;
 }
 
