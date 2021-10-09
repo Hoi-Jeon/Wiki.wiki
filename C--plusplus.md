@@ -72,7 +72,7 @@ public:
     }
 };
 ```
-[A good example from stackoverflow.com](https://stackoverflow.com/a/40944576)
+[Ref: a good example from stackoverflow.com](https://stackoverflow.com/a/40944576)
 
 # Static cast example
 ```C++
@@ -107,8 +107,6 @@ class DerivedClass : public BaseClass {
 };
  
 int main() {
-    // We can only cast through inheritance if we use pointers
-    // Otherwise, you need to construct the type conversion methods yourself
     BaseClass* base_obj = new BaseClass(20, 25);
     DerivedClass* derived_obj = new DerivedClass(10);
  
@@ -156,7 +154,7 @@ In the code, if (ptr) is of the type Child or else derived directly or indirectl
 In other words, we want to check if we can use the passed in pointer p before we do some operation on a child class object even though it's a pointer to base class.
 <br>
 > The need for dynamic_cast generally arises because we want perform derived class operation on a derived class object, but we have only a pointer-or reference-to-base. -Scott Meyers<br>
-[Ref]<https://www.bogotobogo.com/cplusplus/upcasting_downcasting.php>
+[Ref: upcasting and downcasting]<https://www.bogotobogo.com/cplusplus/upcasting_downcasting.php>
 
 ```C++
 // https://www.journaldev.com/37371/static-cast-in-c
