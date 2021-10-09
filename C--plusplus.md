@@ -32,7 +32,7 @@ Upcasting allows us to treat a derived type as though it were its base type. Tha
 ## Downcasting
 The opposite process, converting a base-class pointer (reference) to a derived-class pointer (reference) is called downcasting. Downcasting is not allowed without an explicit type cast. The reason for this restriction is that the is-a relationship is not, in most of the cases, symmetric. A derived class could add new data members, and the class member functions that used these data members wouldn't apply to the base class.
 
-[Ref:](https://www.bogotobogo.com/cplusplus/upcasting_downcasting.php)
+[Ref: Upcasting and Downcasting](https://www.bogotobogo.com/cplusplus/upcasting_downcasting.php)
 
 
 # std::function and std::bind
@@ -188,11 +188,13 @@ class DerivedClass : public BaseClass {
 int main() {
     BaseClass* base_obj = new BaseClass(20, 25);
     DerivedClass* derived_obj = new DerivedClass(10);
+    
+    BaseClass* base_test = new DerivedClass(11);
  
     base_obj->print_obj();
     derived_obj->print_obj();
  
-    // Downcasting - not work
+    // Downcasting - does not work 
     DerivedClass* base_to_derived = dynamic_cast<DerivedClass*>(base_obj);
     if (base_to_derived == nullptr)
         cout << "After casting BaseClass object to DerivedClass, Error\n";
@@ -200,9 +202,18 @@ int main() {
         cout << "After casting BaseClass object to DerivedClass, \n";
         base_to_derived->print_obj(); 
     }
+    
+    // Downcasting - works, since base_test is created from "new DerivedClass"
+    DerivedClass* test = dynamic_cast<DerivedClass*>(base_test);
+    if (test == nullptr)
+        cout << "After casting BaseClass object to DerivedClass, Error\n";
+    else {
+        cout << "After casting BaseClass object to DerivedClass, \n";
+        test->print_obj(); 
+    }
  
     // Upcasting - redundant
-    BaseClass* derived_to_base = dynamic_cast<BaseClass*>(derived_obj);
+    BaseClass* derived_to_base = dynamic_cast<BaseClass*> (derived_obj);
     cout << "After casting DerivedClass object to BaseClass, ";
     derived_to_base->print_obj();
  
@@ -215,6 +226,8 @@ int main() {
 BaseClass Object: a = 20 , b = 25
 DerivedClass Object: a = 200 , b = 200 , c = 10
 After casting BaseClass object to DerivedClass, Error
+After casting BaseClass object to DerivedClass, 
+DerivedClass Object: a = 200 , b = 200 , c = 11
 After casting DerivedClass object to BaseClass, DerivedClass Object: a = 200 , b = 200 , c = 10
 */
 ```
