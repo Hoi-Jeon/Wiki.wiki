@@ -105,7 +105,20 @@ After casting DerivedClass object to BaseClass, BaseClass Object: a = 200 , b = 
 ```
 
 # Dynamic cast example
-"The need for dynamic_cast generally arises because we want perform derived class operation on a derived class object, but we have only a pointer-or reference-to-base." -Scott Meyers<br>
+How do we use the dynamic_cast?
+```C++
+void f(Parent* p) {
+  Child *ptr = dynamic_cast<Child*>(p);
+   if(ptr) { 
+    // we can safely use ptr
+  } 
+}
+```
+In the code, if (ptr) is of the type Child or else derived directly or indirectly from the type Child, the dynamic_cast converts the pointer p to a pointer of type Child. Otherwise, the expression evaluates to 0, the null pointer.
+<br>
+In other words, we want to check if we can use the passed in pointer p before we do some operation on a child class object even though it's a pointer to base class.
+<br>
+> The need for dynamic_cast generally arises because we want perform derived class operation on a derived class object, but we have only a pointer-or reference-to-base. -Scott Meyers<br>
 [Ref: ]<https://www.bogotobogo.com/cplusplus/upcasting_downcasting.php>
 
 ```C++
