@@ -1,3 +1,40 @@
+# Upcasting and Downcasting
+```C++
+class Parent {
+public:
+  void sleep() {}
+};
+
+class Child: public Parent {
+public:
+  void gotoSchool(){}
+};
+
+int main( ) 
+{ 
+  Parent parent;
+  Child child;
+
+  // upcast - implicit type cast allowed
+  Parent *pParent = &child; 
+
+  // downcast - explicit type case required 
+  Child *pChild =  (Child *) &parent;
+
+  pParent -> sleep();
+  pChild -> gotoSchool();
+    
+  return 0; 
+}
+```
+## Upcasting
+Upcasting allows us to treat a derived type as though it were its base type. That's how we decouple ourselves from knowing about the exact type we are dealing with.
+## Downcasting
+The opposite process, converting a base-class pointer (reference) to a derived-class pointer (reference) is called downcasting. Downcasting is not allowed without an explicit type cast. The reason for this restriction is that the is-a relationship is not, in most of the cases, symmetric. A derived class could add new data members, and the class member functions that used these data members wouldn't apply to the base class.
+
+[Ref:](https://www.bogotobogo.com/cplusplus/upcasting_downcasting.php)
+
+
 # std::function and std::bind
 As described in Callable, when invoking a pointer to non-static member function or pointer to non-static data member, the first argument has to be a reference or pointer (including, possibly, smart pointer such as std::shared_ptr and std::unique_ptr) to an object whose member will be accessed.
 
