@@ -192,7 +192,7 @@ int main() {
     base_obj->print_obj();
     derived_obj->print_obj();
  
-    // Downcasting - does not work 
+    // Downcasting - does not work, since **base_obj** is created from "new BaseClass"
     DerivedClass* base_to_derived = dynamic_cast<DerivedClass*>(base_obj);
     if (base_to_derived == nullptr)
         cout << "After casting BaseClass object to DerivedClass, Error\n";
@@ -201,7 +201,7 @@ int main() {
         base_to_derived->print_obj(); 
     }
     
-    // Downcasting - works, since base_test is created from "new DerivedClass"
+    // Downcasting - works, since **base_test** is created from "new DerivedClass"
     DerivedClass* test = dynamic_cast<DerivedClass*>(base_test);
     if (test == nullptr)
         cout << "After casting BaseClass object to DerivedClass, Error\n";
