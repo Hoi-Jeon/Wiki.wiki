@@ -23,3 +23,22 @@ im-config -n ibus
 
 # youtube-dl
 [youtube-dl Download page](https://ytdl-org.github.io/youtube-dl/download.html)
+
+# Rpi Desktop background change with time 
+A bash shellcript (bgChange.sh) for changing Desktop background<br>
+```bash
+#!/bin/bash
+export DISPLAY=:0
+export XAUTHORITY=/home/$USER/.Xauthority
+export XDG_RUNTIME_DIR=/run/user/1000
+pcmanfm --set-wallpaper=$1 --wallpaper-mode=crop
+```
+Edit in crontab
+```bash
+# Launch crontab in nano 
+crontab -e
+
+# Example of launching the above shellcript with a wished picture (example.jpg) at 12:00 in every day
+0 12 * * * /home/pi/bin/bgChange.sh /usr/share/rpd-wallpaper/example.jpg
+```
+
