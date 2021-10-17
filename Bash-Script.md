@@ -1,5 +1,4 @@
-# Manipulating Strings
-## Substring Removal
+# Substring Removal
 **${string%substring}<br>**
 Deletes shortest match of $substring from front of $string.
 ```bash
