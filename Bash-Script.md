@@ -20,7 +20,7 @@ done ### This could be condensed into a "one-liner" if desired.
 [Manipulating Strings](https://tldp.org/LDP/abs/html/string-manipulation.html)<br>
 
 # Caret^ in bash script
-## Beginning of line ( ^ ) 
+**Beginning of line ( ^ )<br>**
 caret Symbol ^ matches the expression at the start of a line. 
 ```bash
 $ grep "^Nov 10" messages.1
@@ -28,7 +28,7 @@ Nov 10 01:12:55 gs123 ntpd[2241]: time reset +0.177479 s
 Nov 10 01:17:17 gs123 ntpd[2241]: synchronized to LOCAL(0), stratum 10
 Nov 10 01:18:49 gs123 ntpd[2241]: synchronized to 15.1.13.13, stratum 3
 ```
-## Exception in the character class
+**Exception in the character class<br>**
 If you want to search for all the characters except those in the square bracket, then use ^ (Caret) symbol as the first character after open square bracket. The following example searches for a line which does not start with the vowel letter from dictionary word file in linux. Here, the brackets means the characters in the bracket will be found individually.
 ```bash
 grep -i  "^[^aeiou]" /usr/share/dict/linux.words
