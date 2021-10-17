@@ -45,7 +45,7 @@ done ### This could be condensed into a "one-liner" if desired.
 ```
 [Manipulating Strings](https://tldp.org/LDP/abs/html/string-manipulation.html)<br>
 
-# Caret^ in bash script
+# ^ in bash script
 **Beginning of line ( ^ )<br>**
 caret Symbol ^ matches the expression at the start of a line. 
 ```bash
