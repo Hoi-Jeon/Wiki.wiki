@@ -1,6 +1,6 @@
 # Manipulating Strings
 ## Substring Removal
-### ${string%substring}
+**${string%substring}<br>**
 Deletes shortest match of $substring from front of $string.<br>
 ```bash
 # Rename all filenames in $PWD with "TXT" suffix to a "txt" suffix.
