@@ -1,4 +1,4 @@
-# Rename all files in the same folder
+# Rename all files in script
 The ${variable%.*} notation means take the value of $variable, strip off the pattern .*
 ```bash
 extBefore="JPG"
@@ -13,7 +13,7 @@ done
 for i in *.jpg; do convert $i ${i%jpg}png; done
 ```
 
-# Defining a Bash Variable With or Without ‘export’
+# Export?
 ```bash
 $ MYVAR=1729
 $ export MYVAR=1729
@@ -43,7 +43,6 @@ do
   #+ starting from the right-hand-side of the variable $i . . .
 done ### This could be condensed into a "one-liner" if desired.
 ```
-
 [Manipulating Strings](https://tldp.org/LDP/abs/html/string-manipulation.html)<br>
 
 # Caret^ in bash script
@@ -60,5 +59,4 @@ If you want to search for all the characters except those in the square bracket,
 ```bash
 grep -i  "^[^aeiou]" /usr/share/dict/linux.words
 ```
-
 [Regular Expressions in Grep Command](https://www.thegeekstuff.com/2011/01/regular-expressions-in-grep-command/)<br>
