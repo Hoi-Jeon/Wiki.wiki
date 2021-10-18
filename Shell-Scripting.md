@@ -40,7 +40,9 @@ Extracts $length characters of substring from $string at $position.<br>
 
 ## Delete string
 **${string%substring}<br>**
-Deletes shortest match of $substring from front of $string.
+Deletes shortest match of $substring from front of $string.<br>
+**${string##substring}<br>**
+Deletes longest match of $substring from front of $string.<br>
 ```bash
 # Rename all filenames in $PWD with "TXT" suffix to a "txt" suffix.
 # For example, "file1.TXT" becomes "file1.txt" . . .
@@ -53,9 +55,15 @@ do
   #+ starting from the right-hand-side of the variable $i . . .
 done ### This could be condensed into a "one-liner" if desired.
 ```
+## Substring Replacement
+**${string/substring/replacement}br>**
+Replace first match of $substring with $replacement.<br>
+**string//substring/replacement}<br>**
+eplace all matches of $substring with $replacement.<br>
+
 [Manipulating Strings](https://tldp.org/LDP/abs/html/string-manipulation.html)<br>
 
-# ^ in bash script
+# Caret(^) in shell script
 **Beginning of line ( ^ )<br>**
 caret Symbol ^ matches the expression at the start of a line. 
 ```bash
