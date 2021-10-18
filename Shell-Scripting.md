@@ -63,7 +63,7 @@ mv -- $f "${f%.${extBefore}}.${extAfter}"
 done
 ```
 ## Substring Replacement
-**${string/substring/replacement}br>**
+**${string/substring/replacement}<br>**
 Replace first match of $substring with $replacement.<br>
 **${string//substring/replacement}<br>**
 Replace all matches of $substring with $replacement.<br>
