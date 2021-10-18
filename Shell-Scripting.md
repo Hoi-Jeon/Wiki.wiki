@@ -29,6 +29,16 @@ Braces{} cause the commands to be grouped together but not in a subshell.<br>
 [How to use double or single brackets, parentheses, curly braces](https://stackoverflow.com/questions/2188199/how-to-use-double-or-single-brackets-parentheses-curly-braces)
 
 # Manipulating Strings
+## String Length
+**${#string}<br>**
+
+## Substring Extraction
+**${string:position}<br>**
+Extracts substring from $string at $position.<br>
+**${string:position:length}<br>**
+Extracts $length characters of substring from $string at $position.<br>
+
+## Delete string
 **${string%substring}<br>**
 Deletes shortest match of $substring from front of $string.
 ```bash
@@ -43,14 +53,6 @@ do
   #+ starting from the right-hand-side of the variable $i . . .
 done ### This could be condensed into a "one-liner" if desired.
 ```
-String Length
-**${#string}<br>**
-
-
-
-
-
-
 [Manipulating Strings](https://tldp.org/LDP/abs/html/string-manipulation.html)<br>
 
 # ^ in bash script
