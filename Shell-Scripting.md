@@ -1,18 +1,7 @@
-# Rename all files in script
-The ${variable%.*} notation means take the value of $variable, strip off the pattern .*
-```bash
-extBefore="JPG"
-extAfter="PNG"
-
-for f in *.${extBefore}; do
-mv -- $f "${f%.${extBefore}}.${extAfter}"
-done
-```
-
+# Change the picture format
 ```bash
 for i in *.jpg; do convert $i ${i%jpg}png; done
 ```
-
 # Export?
 ```bash
 $ MYVAR=1729
@@ -31,17 +20,27 @@ Braces{} cause the commands to be grouped together but not in a subshell.<br>
 # Manipulating Strings
 ## String Length
 **${#string}<br>**
-
+```bash
+stringZ=abcABC123ABCabc
+echo ${#stringZ}                 # 15
+```
 ## Substring Extraction
 **${string:position}<br>**
 Extracts substring from $string at $position.<br>
 **${string:position:length}<br>**
 Extracts $length characters of substring from $string at $position.<br>
-
+```bash
+stringZ=abcABC123ABCabc
+#       0123456789.....
+#       0-based indexing.
+echo ${stringZ:0}                            # abcABC123ABCabc
+echo ${stringZ:1}                            # bcABC123ABCabc
+echo ${stringZ:7:3}                          # 23A
+```
 ## Delete string
 **${string%substring}<br>**
 Deletes shortest match of $substring from front of $string.<br>
-**${string##substring}<br>**
+**${string%%substring}<br>**
 Deletes longest match of $substring from front of $string.<br>
 ```bash
 # Rename all filenames in $PWD with "TXT" suffix to a "txt" suffix.
@@ -55,12 +54,27 @@ do
   #+ starting from the right-hand-side of the variable $i . . .
 done ### This could be condensed into a "one-liner" if desired.
 ```
+```bash
+extBefore="JPG"
+extAfter="PNG"
+
+for f in *.${extBefore}; do
+mv -- $f "${f%.${extBefore}}.${extAfter}"
+done
+```
 ## Substring Replacement
 **${string/substring/replacement}br>**
 Replace first match of $substring with $replacement.<br>
-**string//substring/replacement}<br>**
-eplace all matches of $substring with $replacement.<br>
+**${string//substring/replacement}<br>**
+Replace all matches of $substring with $replacement.<br>
 
+```bash
+stringZ=abcABC123ABCabc
+echo ${stringZ/abc/xyz}       # xyzABC123ABCabc
+                              # Replaces first match of 'abc' with 'xyz'.
+echo ${stringZ//abc/xyz}      # xyzABC123ABCxyz
+                              # Replaces all matches of 'abc' with # 'xyz'.
+```
 [Manipulating Strings](https://tldp.org/LDP/abs/html/string-manipulation.html)<br>
 
 # Caret(^) in shell script
