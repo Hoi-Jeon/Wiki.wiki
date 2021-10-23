@@ -1,3 +1,6 @@
+# Setting up VNC
+[Link](https://developer.nvidia.com/embedded/learn/tutorials/vnc-setup)
+
 # Launch Nsight
 ```bash
 nsight -vm /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
