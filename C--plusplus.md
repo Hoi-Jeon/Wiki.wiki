@@ -197,16 +197,15 @@ int main() {
     if (base_to_derived == nullptr)
         cout << "After casting BaseClass object to DerivedClass, Error\n";
     else {
-        cout << "After casting BaseClass object to DerivedClass, \n";
-        base_to_derived->print_obj(); 
+        cout << "SHOULD NOT REACH HERE";
     }
     
     // Downcasting - works, since **base_test** is created from "new DerivedClass"
     DerivedClass* test = dynamic_cast<DerivedClass*>(base_test);
     if (test == nullptr)
-        cout << "After casting BaseClass object to DerivedClass, Error\n";
+        cout << "SHOULD NOT REACH HERE";
     else {
-        cout << "After casting BaseClass object to DerivedClass, \n";
+        cout << "After casting BaseClass object to DerivedClass, ";
         test->print_obj(); 
     }
  
@@ -224,8 +223,7 @@ int main() {
 BaseClass Object: a = 20 , b = 25
 DerivedClass Object: a = 200 , b = 200 , c = 10
 After casting BaseClass object to DerivedClass, Error
-After casting BaseClass object to DerivedClass, 
-DerivedClass Object: a = 200 , b = 200 , c = 11
+After casting BaseClass object to DerivedClass, DerivedClass Object: a = 200 , b = 200 , c = 11
 After casting DerivedClass object to BaseClass, DerivedClass Object: a = 200 , b = 200 , c = 10
 */
 ```
