@@ -185,8 +185,7 @@ class DerivedClass : public BaseClass {
  
 int main() {
     BaseClass* base_obj = new BaseClass(20, 25);
-    DerivedClass* derived_obj = new DerivedClass(10);
-    
+    DerivedClass* derived_obj = new DerivedClass(10);    
     BaseClass* base_test = new DerivedClass(11);
  
     base_obj->print_obj();
