@@ -43,10 +43,10 @@ crontab -e
 ```
 
 # Motion
-sudo apt-get install motion
-[Motion Reference] (https://www.instructables.com/How-to-Make-Raspberry-Pi-Webcam-Server-and-Stream-/)
-
 ```bash
+# Install
+sudo apt-get install motion
+
 # Edit /etc/default/motion
 # and change start_motion_daemon=no to start_motion_daemon=yes
 # Next enable motion by entering the following at the command line:
@@ -55,3 +55,4 @@ sudo systemctl enable motion
 # You can confirm motion is running by checking the output from the following command:
 sudo service motion status
 ```
+[Motion Reference] (https://www.instructables.com/How-to-Make-Raspberry-Pi-Webcam-Server-and-Stream-/)
