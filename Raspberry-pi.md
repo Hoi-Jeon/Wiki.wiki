@@ -49,7 +49,7 @@ ifconfig
 
 # Set for the webcam streaming
 sudo geany /etc/motion/motion.conf
-# daemon off -> daemon off
+# daemon off -> daemon on
 # setup_mode on -> setup_mode off: to solve the color quality issue with certain webcams
 # stream_localhost on -> stream_localhost off
 # webcontrol_localhost on -> webcontrol_localhost off
