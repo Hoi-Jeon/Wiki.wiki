@@ -42,7 +42,7 @@ crontab -e
 0 12 * * * /home/pi/bin/bgChange.sh /usr/share/rpd-wallpaper/example.jpg
 ```
 
-# Motion
+# Motion (RPi Webcam server)
 ```bash
 # Install
 sudo apt-get install motion
