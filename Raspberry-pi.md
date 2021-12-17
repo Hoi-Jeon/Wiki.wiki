@@ -44,6 +44,16 @@ crontab -e
 
 # Motion (RPi Webcam server)
 ```bash
+# Get the address (e.g. 192.168.xxx.xxx=
+ifconfig
+
+# Set for the webcam streaming
+sudo geany /etc/motion/motion.conf
+# daemon off -> daemon off
+# setup_mode on -> setup_mode off: to solve the color quality issue with certain webcams
+# stream_localhost on -> stream_localhost off
+# webcontrol_localhost on -> webcontrol_localhost off
+
 # Install
 sudo apt-get install motion
 
