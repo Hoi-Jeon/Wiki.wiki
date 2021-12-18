@@ -1,5 +1,4 @@
 # Install Korean font
-
 ```bash
 # Install fonts and Hangul input
 sudo apt-get install fonts-unfonts-core ibus-hangul
@@ -72,9 +71,13 @@ Streaming of ALSA Record device
 ```bash
 # Check the card number of ALSA
 arecord -L
+#**** List of CAPTURE Hardware Devices ****
+#card 2: WEBCAM [GENERAL WEBCAM], device 0: USB Audio [USB Audio]
+#  Subdevices: 1/1
+#  Subdevice #0: subdevice #0
 
-# Launch VLC, for the record card # with http:\\X.X.X.X:YYYY
-cvlc -vvv alsa://plughw:# --sout '#transcode{acodec=mp3,ab=64,channels=1}:standard{access=http,dst=X.X.X.X:YYYY/out.mp3}'
+# Launch VLC for streaming in http:\\X.X.X.X:YYYY
+cvlc -vvv alsa://plughw:2 --sout '#transcode{acodec=mp3,ab=64,channels=1}:standard{access=http,dst=X.X.X.X:YYYY/out.mp3}'
 ```
 Streaming of PulseAudio sink
 ```bash
