@@ -42,9 +42,9 @@ crontab -e
 0 12 * * * /home/pi/bin/bgChange.sh /usr/share/rpd-wallpaper/example.jpg
 ```
 
-# Motion (RPi Webcam server)
+# Streaming - Video (motion)
 ```bash
-# Get the address (e.g. 192.168.xxx.xxx=
+# Get the address (e.g. 192.168.xxx.xxx)
 ifconfig
 
 # Set for the webcam streaming
@@ -66,3 +66,25 @@ sudo systemctl enable motion
 sudo service motion status
 ```
 [Motion Reference] (https://www.instructables.com/How-to-Make-Raspberry-Pi-Webcam-Server-and-Stream-/)
+
+# Streaming - Audio (cvlc)
+Streaming of ALSA Record device
+```bash
+# Check the card number of ALSA
+arecord -L
+
+# Launch VLC, for the record card # with http:\\X.X.X.X:YYYY
+cvlc -vvv alsa://plughw:# --sout '#transcode{acodec=mp3,ab=64,channels=1}:standard{access=http,dst=X.X.X.X:YYYY/out.mp3}'
+```
+Streaming of PulseAudio sink
+```bash
+# Check the pulse audio port name
+pactl list | grep "Monitor Source" | awk '{print $3}'
+
+#pi@rpifour:~ $ pactl list | grep "Monitor Source" | awk '{print $3}'
+#alsa_output.platform-bcm2835_audio.digital-stereo.monitor
+#alsa_output.platform-bcm2835_audio.analog-stereo.monitor
+
+# Launch VLC, for the record card # with http:\\X.X.X.X:YYYY
+cvlc -vvv pulse://alsa_output.platform-bcm2835_audio.analog-stereo.monitor --sout '#transcode{acodec=mp3,ab=64,channels=1}:standard{access=http,dst=X.X.X.X:YYYY/out.mp3}'
+```
