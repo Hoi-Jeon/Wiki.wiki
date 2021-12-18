@@ -88,6 +88,6 @@ pactl list | grep "Monitor Source" | awk '{print $3}'
 #alsa_output.platform-bcm2835_audio.digital-stereo.monitor
 #alsa_output.platform-bcm2835_audio.analog-stereo.monitor
 
-# Launch VLC, for the record card # with http:\\X.X.X.X:YYYY
+# Launch VLC for streaming in http:\\X.X.X.X:YYYY
 cvlc -vvv pulse://alsa_output.platform-bcm2835_audio.analog-stereo.monitor --sout '#transcode{acodec=mp3,ab=64,channels=1}:standard{access=http,dst=X.X.X.X:YYYY/out.mp3}'
 ```
