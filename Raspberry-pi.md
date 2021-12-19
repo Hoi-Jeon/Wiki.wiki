@@ -77,7 +77,7 @@ arecord -L
 #  Subdevices: 1/1
 #  Subdevice #0: subdevice #0
 
-# Launch VLC for streaming in http:\\X.X.X.X:YYYY
+# Launch VLC for streaming in http:\\X.X.X.X:YYYY/out.mp3
 cvlc -vvv alsa://plughw:2 --sout '#transcode{acodec=mp3,ab=64,channels=1}:standard{access=http,dst=X.X.X.X:YYYY/out.mp3}'
 ```
 Streaming of PulseAudio sink
