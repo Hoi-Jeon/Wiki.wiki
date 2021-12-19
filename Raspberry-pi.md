@@ -43,6 +43,9 @@ crontab -e
 
 # Streaming - Video (motion)
 ```bash
+# Install
+sudo apt-get install motion
+
 # Get the address (e.g. 192.168.xxx.xxx)
 ifconfig
 
@@ -53,11 +56,9 @@ sudo geany /etc/motion/motion.conf
 # stream_localhost on -> stream_localhost off
 # webcontrol_localhost on -> webcontrol_localhost off
 
-# Install
-sudo apt-get install motion
+# Change start_motion_daemon=no to start_motion_daemon=yes
+sudo geany /etc/default/motion
 
-# Edit /etc/default/motion
-# and change start_motion_daemon=no to start_motion_daemon=yes
 # Next enable motion by entering the following at the command line:
 sudo systemctl enable motion
 
