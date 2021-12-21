@@ -100,8 +100,8 @@ bluetoothctl
 [NameOfBTDevices]# devices
 Device XX:XX:XX:XX:XX:XX NameOfBTDevices
 ```
+Script for re-pairing Bluetooth devices
 ```bash
-# Re-pairing Bluetooth 
 #!/bin/bash
 bluetoothctl << EOF
 power on
