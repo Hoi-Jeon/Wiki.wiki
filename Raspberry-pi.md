@@ -105,7 +105,7 @@ Script for re-pairing Bluetooth devices
 #!/bin/bash
 bluetoothctl << EOF
 power on
-connect 02:FD:BC:00:14:53
+connect XX:XX:XX:XX:XX:XX
 exit
 EOF
 ```
