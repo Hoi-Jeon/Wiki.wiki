@@ -92,3 +92,21 @@ pactl list | grep "Monitor Source" | awk '{print $3}'
 # Launch VLC for streaming in http:\\X.X.X.X:YYYY/out.mp3
 cvlc -vvv pulse://alsa_output.platform-bcm2835_audio.analog-stereo.monitor --sout '#transcode{acodec=mp3,ab=64,channels=1}:standard{access=http,dst=X.X.X.X:YYYY/out.mp3}'
 ```
+
+# Bluetooth connection
+```bash
+# How to check the Address of connected devices
+bluetoothctl
+[NameOfBTDevices]# devices
+Device XX:XX:XX:XX:XX:XX NameOfBTDevices
+```
+```bash
+# Re-pairing Bluetooth 
+#!/bin/bash
+bluetoothctl << EOF
+power on
+connect 02:FD:BC:00:14:53
+exit
+EOF
+```
+
