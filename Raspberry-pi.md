@@ -21,6 +21,20 @@ im-config -n ibus
 [Set up a Raspberry Pi as a File Server for your local network](https://magpi.raspberrypi.org/articles/samba-file-server)
 
 # youtube-dl
+```bash
+# Download the mp3 file without upload ID
+# Reduce the volume by 12 dB
+# Remove the original mp3 file
+
+#!/bin/bash
+
+fileout=$(youtube-dl --get-filename -o %\(title\)s.%\(ext\)s $1)
+echo $fileout
+youtube-dl --extract-audio --audio-format mp3 -o "%(title)s.%(ext)s" $1
+sox "${fileout%.*}".mp3 "${fileout%.*}"_12dB.mp3 gain -n -12
+rm "${fileout%.*}".mp3
+```
+
 [youtube-dl Download page](https://ytdl-org.github.io/youtube-dl/download.html)
 
 # Rpi Desktop background change with time 
