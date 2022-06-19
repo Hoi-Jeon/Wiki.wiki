@@ -43,16 +43,13 @@ Deletes shortest match of $substring from front of $string.<br>
 **${string%%substring}<br>**
 Deletes longest match of $substring from front of $string.<br>
 ```bash
-# Rename all filenames in $PWD with "TXT" suffix to a "txt" suffix.
-# For example, "file1.TXT" becomes "file1.txt" . . .
-SUFF=TXT
-suff=txt
-for i in $(ls *.$SUFF)
-do
-  mv -f $i ${i%.$SUFF}.$suff
-  #  Leave unchanged everything *except* the shortest pattern match
-  #+ starting from the right-hand-side of the variable $i . . .
-done ### This could be condensed into a "one-liner" if desired.
+# Make the volume of all mp3 files (having a space in the file name" by 12dB
+
+#!/bin/bash
+for f in *.mp3; do
+    echo "$f" ....converting
+    sox "$f" "${f%.mp3}"_12dB.mp3 gain -n -12
+done
 ```
 ```bash
 extBefore="JPG"
