@@ -41,9 +41,6 @@ sudo geany /etc/samba/smb.conf
 #Guest ok = yes
 ```
 
-
-/home/pi/share
-
 # youtube-dl
 ```bash
 # Download the mp3 file without upload ID
