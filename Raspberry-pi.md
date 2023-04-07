@@ -25,6 +25,25 @@ sudo apt install printer-driver-splix
 # Samba 
 [Set up a Raspberry Pi as a File Server for your local network](https://magpi.raspberrypi.org/articles/samba-file-server)
 
+```bash
+# Where to set up samba configuration
+sudo geany /etc/samba/smb.conf
+
+#[share]
+#Comment = Pi shared folder
+#Path = /share
+#Browseable = yes
+#Writeable = Yes
+#only guest = no
+#create mask = 0777
+#directory mask = 0777
+#Public = yes
+#Guest ok = yes
+```
+
+
+/home/pi/share
+
 # youtube-dl
 ```bash
 # Download the mp3 file without upload ID
