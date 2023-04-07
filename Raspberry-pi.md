@@ -17,6 +17,11 @@ im-config -n ibus
 # Print Server
 [Raspberry Pi Print Server: Setup a Network Printer](https://pimylifeup.com/raspberry-pi-print-server/)
 
+```bash
+# How to add Samsung printer drivers
+sudo apt install printer-driver-splix
+```
+
 # Samba 
 [Set up a Raspberry Pi as a File Server for your local network](https://magpi.raspberrypi.org/articles/samba-file-server)
 
