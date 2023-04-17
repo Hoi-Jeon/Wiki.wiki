@@ -32,8 +32,14 @@ So 2>&1 simply says redirect standard error to standard output.<br>
 ```bash
 service sshd status
 ```
-# HowTo: Remount /etc/fstab Without Reboot in Linux
+# How to mount Samba folder with /etc/fstab 
 ```bash
+# Add in /etc/fstab
+//192.168.xxx.xxx/SambaFolderNameServer /home/johndoe/SambaFolderNameClient cifs credentials=/home/johndoe/.smbcredentials,file_mode=0777,dirmode=0777,iocharset=utf8 0 0
+```
+
+```bash
+# Remount /etc/fstab Without Reboot in Linux
 sudo mount -a
 ```
 [HowTo: Remount /etc/fstab Without Reboot in Linux](https://www.shellhacks.com/remount-etc-fstab-without-reboot-linux/)
