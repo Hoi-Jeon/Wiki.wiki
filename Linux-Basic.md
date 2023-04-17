@@ -32,3 +32,8 @@ So 2>&1 simply says redirect standard error to standard output.<br>
 ```bash
 service sshd status
 ```
+# HowTo: Remount /etc/fstab Without Reboot in Linux
+```bash
+sudo mount -a
+```
+[[What is /dev/null 2>&1?](https://www.shellhacks.com/remount-etc-fstab-without-reboot-linux/)](https://www.shellhacks.com/remount-etc-fstab-without-reboot-linux/)
