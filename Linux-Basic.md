@@ -36,4 +36,4 @@ service sshd status
 ```bash
 sudo mount -a
 ```
-[[What is /dev/null 2>&1?](https://www.shellhacks.com/remount-etc-fstab-without-reboot-linux/)](https://www.shellhacks.com/remount-etc-fstab-without-reboot-linux/)
+[HowTo: Remount /etc/fstab Without Reboot in Linux](https://www.shellhacks.com/remount-etc-fstab-without-reboot-linux/)
