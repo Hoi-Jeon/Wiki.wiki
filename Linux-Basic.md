@@ -36,10 +36,18 @@ service sshd status
 ```bash
 # Add in /etc/fstab
 //192.168.xxx.xxx/SambaFolderNameServer /home/johndoe/SambaFolderNameClient cifs credentials=/home/johndoe/.smbcredentials,file_mode=0777,dirmode=0777,iocharset=utf8 0 0
-```
 
-```bash
 # Remount /etc/fstab Without Reboot in Linux
 sudo mount -a
 ```
+
+# How to mount Samba folder in console
+```bash
+# Mount 
+sudo mount -t cifs //192.168.xxx.xxx/SambaFolderNameServer /home/johndoe/SambaFolderNameClient -o username=johndoe,password=*****,iocharset=utf8,file_mode=0777,dir_mode=0777
+
+# Unmount
+sudo umount /home/pi/MountFolderName
+```
+
 [HowTo: Remount /etc/fstab Without Reboot in Linux](https://www.shellhacks.com/remount-etc-fstab-without-reboot-linux/)
