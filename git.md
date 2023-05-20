@@ -1,0 +1,5 @@
+¸¸¸bash
+
+ssh-keygen -o -t rsa -C "email@example.com"
+
+¸¸¸
