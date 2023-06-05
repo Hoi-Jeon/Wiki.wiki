@@ -1,3 +1,8 @@
+# how to use grep for finding a word recursively inside the files with some specific extensions
+```bash
+grep -irn  --include=*.{h,cpp} "Word2Find"  ./ 
+```
+
 # What is "Source"?
 Sourcing a script will run the commands in the current shell process.<br>
 Executing a script will run the commands in a new shell process.<br>
