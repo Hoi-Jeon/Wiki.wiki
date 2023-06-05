@@ -1,4 +1,5 @@
-# how to use grep for finding a word recursively inside the files with some specific extensions
+# grep
+How to use grep for finding a word recursively inside the files with some specific extensions
 ```bash
 grep -irn  --include=*.{h,cpp} "Word2Find"  ./ 
 ```
